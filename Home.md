@@ -137,3 +137,26 @@ When running a project two pieces of information are required, the base location
 | --consoleNode | Use the specified to run the MRI analysis.                |               |
 | --start       | Start at the specified phase. (Analysis, Report)          |               |
 | --end         | End at the specified phase. (Discovery, Analysis, Report) | Report        |
+
+<a name="AIPcompatibility"></a>
+# CAST AIP versions compatibility
+
+This extension is compatible with **all AIP versions from 8.3.3** and above, and will be also in future versions.
+
+<a name="expect"></a>
+# What results can you expect?
+
+AIP analysis and HL analysis will be kicked-off for the scope specified.
+What else to add ? any specific report generated ?
+
+<a name="KnownIssues"></a>
+# Known issues
+
+- none
+
+<a name="Limitations"></a>
+# Limitations and potential enhancements
+
+- analysis will complete fine if there are sufficient memory on the analysis machine.
+
+
