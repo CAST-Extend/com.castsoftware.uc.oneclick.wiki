@@ -152,11 +152,11 @@ What else to add ? any specific report generated ?
 <a name="KnownIssues"></a>
 # Known issues
 
-- none
+- None
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- analysis will complete fine if there are sufficient memory on the analysis machine.
+- None
 
 
