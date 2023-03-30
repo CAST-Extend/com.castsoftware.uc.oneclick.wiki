@@ -6,7 +6,8 @@ OneClick is an automation tool designed to perform a due diligence assessment fr
 1. Run CAST Highlight Analysis
 1. Generate Due Diligence Assessment Report
 
-# OneClick Prerequisites
+# OneClick Installation
+## Prerequisites
 
 Running OneClick requires access to:
 * AIP Console – version 1.28 or higher
@@ -16,7 +17,7 @@ Running OneClick requires access to:
 * Python – version 3.10
 In addition, it requires the installation and location of CAST Imaging Console and Highlight automation tools. These tools are available either on the CAST Extend website or Highlight portal.
 
-# OneClick Installation
+## Installation
 1.  [Download Python \| Python.org](https://www.python.org/downloads/) (if not already installed).
     * The tool was tested using python version 3.10
     * When installing python be sure to check the “Add Python to Path option”
