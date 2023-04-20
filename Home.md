@@ -44,9 +44,9 @@ In addition, it requires the installation and location of CAST Imaging Console a
 OneClick has two types of arguments, config and run. The first is used to configure the global and/or project configuration files. The second to run discovery, analyses, and reporting.
 
 ```
-oneClick config -b <base location> [-p <project name>] 
+oneClick config [-p <project name>] 
 		or
-oneClick run -b <base location> -p <project name>
+oneClick run -p <project name>
 ```
 
 # Global Configuration
