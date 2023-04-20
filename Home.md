@@ -79,7 +79,7 @@ oneClick config -b <base location> [-p <project name>] --consoleURL=http:\\<serv
 To run Highlight scans and upload them to the portal, both the Agent and CLI tool must be installed. They can be downloaded from the Application Scans page in the Highlight portal. ![Graphical user interface, text, application, email Description automatically generated](m[edia](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.oneclick/main/media/655e6bf3ea23051dcde0c76e0df1410b.png)
 
 ```
-oneClick config -b <base location> [-p <project name>] --hlURL=<portal-url> --hlUser=<username> --hlPassword=<password> --hlInstance=<Instance-ID> --hlCLI=<CLI-location> --HLPerlInstallDir=<agent-location>/strawberry/perl> --HLAnalyzerDir=<agent-location>/perl
+oneClick config [-p <project name>] --hlURL=<portal-url> --hlUser=<username> --hlPassword=<password> --hlInstance=<Instance-ID> --hlCLI=<CLI-location> --HLPerlInstallDir=<agent-location>/strawberry/perl> --HLAnalyzerDir=<agent-location>/perl
 ```
 
 | Parameter        | Description                                              | Default Value |
@@ -94,7 +94,7 @@ oneClick config -b <base location> [-p <project name>] --hlURL=<portal-url> --hl
 The AIP Rest API is part of the Health and Engineering Portal (HDED) installation and is used to generate the assessment report. There are two distinct portal versions Standalone and Integrated and OneClick will work with both. The OneClick configuration is as follows:
 
 ```
-oneClick config -b <code location> [-p <project name>] --aipURL <URL> --aipUser <username> --aipPassword <password>
+oneClick config [-p <project name>] --aipURL <URL> --aipUser <username> --aipPassword <password>
 ```
 
 | Parameter     | Description               | Default Value |
@@ -106,7 +106,7 @@ oneClick config -b <code location> [-p <project name>] --aipURL <URL> --aipUser 
 ## Other
 
 ```
-oneClick config -b <code location> [-p <project name>] [--java_home <java>] --report_template <template> [cloc_version <cloc-1.96.exe>]
+oneClick config [-p <project name>] [--java_home <java>] --report_template <template> [cloc_version <cloc-1.96.exe>]
 ```
 
 | Parameter       | Description                                                                                                                                                    | Default Value |
@@ -132,7 +132,7 @@ Projects are maintained using the DELIVER folder and a json file, found in the â
 ### The Command Line
 
 ```
-oneClick run -b <base location> -p <project name>
+oneClick run -p <project name>
 ```
 
 When running a project two pieces of information are required, the base location and the project name. When a project is run for the first time, OneClick, generates the project configuration file, then incorporates all global configuration items. Next, the DELIVER/project folder is scanned for applications and added to the configuration. Going forward a combination of the project configuration file and DELIVER contents are used to maintain the project integrity.
