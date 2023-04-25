@@ -24,19 +24,12 @@ Running OneClick requires access to:
 In addition, it requires the installation and location of CAST Imaging Console and Highlight automation tools. These tools are available either on the CAST Extend website or Highlight portal.
 
 ## Installation
-1.  [Download Python \| Python.org](https://www.python.org/downloads/) (if not already installed).
-    * The tool was tested using python version 3.10
-    * When installing python be sure to check the “Add Python to Path option”
-
-        ![Expected folder structure](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.oneclick/main/media/bc9c224100a437083c551e4bfb2da76d.png)
-        
-2.  Download the OneClick extension from the CAST Extend web site.
-3.  Expand the nugget file into a folder, using zip.
-4.  Open a command prompt, hold down windows key and press r, then type cmd enter.
-5.  Go to the folder containing the expanded nugget file.
-6.  Type: install \<base folder location\>
+1.  Download the OneClick extension from the CAST Extend website.
+2.  Extract the contents of the nugget file into a folder using a zip extraction tool.
+3.  Right-click on the **install.bat** file and select "Run as administrator".
     * The base folder location will hold all files used and/or created by the OneClick tool.
     * For more on this see the Environment section below.
+
 # Command Line Arguments
 
 <a name="configuration"></a>
