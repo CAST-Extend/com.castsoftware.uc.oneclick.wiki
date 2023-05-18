@@ -1,0 +1,2 @@
+# Creating a New Project
+To start a new project, make a folder in the DELIVER folder and name it something that describes the project. Inside the project folder, make more folders for each application. Then source code is added to each application folder.  OneClick uses the folder structure to create the project configuration file and track all its operations.
