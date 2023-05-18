@@ -28,9 +28,11 @@ In addition, it requires the installation and location of CAST Imaging Console a
 ## Installation
 1.  Download the OneClick extension from the CAST Extend website.
 2.  Extract the contents of the nugget file into a folder using a zip extraction tool.
-3.  Right-click on the **install.bat** file and select "Run as administrator".
+3.  Right-click on the **pre_install.bat** file and select "Run as administrator".
+4.  Run **install.bat** file.
     * The base folder location will hold all files used and/or created by the OneClick tool.
     * For more on this see the Environment section below.
+
 
 # Command Line Arguments
 
