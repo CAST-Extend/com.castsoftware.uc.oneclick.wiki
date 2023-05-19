@@ -2,6 +2,8 @@
 Starting a new project? Create a folder within the DELIVER folder and label it according to the project's description. In this folder, you should also make sub-folders to represent each application within the project. Afterward, add the relevant project source code to each of these sub-folders. Remember that applications can always be added to an existing project.
 
 ![Graphical user interface, application Description automatically generated](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.oneclick/main/media/a8a164e65148353b0e8f8253f432fd80.png)
+
+## Running it
 ```
 oneClick run -p <project name> [--start {Analysis,Report}] [--end {Discovery,Analysis,Report}] 
 ```
