@@ -112,36 +112,6 @@ oneClick config [-p <project name>] [--java_home <java>] --report_template <temp
 | report_template | The absolute location of the assessment report template.                                                                                                       |               |
 | cloc_version    | The cloc executable is located in the scripts folder and is set by default to cloc-1.96.exe. A new executable name can be added here to override this version. |               |
 
-# Running the tool
-
-## Creating a New Project
-
-### Environment
-
-The first step in creating a new project is to create a folder in the DELIVER folder. The folder name is used to identify the project, it is recommended that the name be self-descriptive. Under the project folder, one or more application folders should be created. As with the project, the application folder names are used to identify each application going forward. OneClick uses this folder structure to create the application project file and tracks all projects using this folder structure.
-
-![Graphical user interface, application Description automatically generated](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.oneclick/main/media/a8a164e65148353b0e8f8253f432fd80.png)
-
-### Project Configuration
-
-Projects are maintained using the DELIVER folder and a json file, found in the “.oneClick” folder. The project configuration file has the same name as the project and is maintained by OneClick. It is maintained by OneClick and should not be directly updated by the user.
-
-### The Command Line
-
-```
-oneClick run -p <project name>
-```
-
-When running a project two pieces of information are required, the base location and the project name. When a project is run for the first time, OneClick, generates the project configuration file, then incorporates all global configuration items. Next, the DELIVER/project folder is scanned for applications and added to the configuration. Going forward a combination of the project configuration file and DELIVER contents are used to maintain the project integrity.
-
-### Other Parameters
-
-| Parameter     | Description                                               | Default Value |
-|---------------|-----------------------------------------------------------|---------------|
-| --consoleNode | Use the specified to run the MRI analysis.                |               |
-| --start       | Start at the specified phase. (Analysis, Report)          |               |
-| --end         | End at the specified phase. (Discovery, Analysis, Report) | Report        |
-
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
