@@ -1,3 +1,15 @@
+# Prerequisites
+
+Running OneClick requires access to:
+* AIP Console – version 1.28 or higher
+* Highlight – version 5.4.70 or higher
+* AIP Dashboard REST API – version 2.9.1 or higher
+* Cast Storage System (CSS) – version 4 or higher
+* Python – version 3.10
+
+In addition, it requires the installation and location of CAST Imaging Console and Highlight automation tools. These tools are available either on the CAST Extend website or Highlight portal.
+
+# OneClick Installation Guide
 This guide will walk you through the installation process for the OneClick extension from the CAST Extend website. The steps below will help you set up the OneClick tool on your system.
 
 ## Prerequisites
