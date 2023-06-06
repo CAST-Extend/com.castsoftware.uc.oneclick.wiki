@@ -28,17 +28,6 @@ Running OneClick requires access to:
 
 In addition, it requires the installation and location of CAST Imaging Console and Highlight automation tools. These tools are available either on the CAST Extend website or Highlight portal.
 
-# Command Line Arguments
-<a name="configuration"></a>
-
-OneClick has two types of arguments, config and run. The first is used to configure the global and/or project configuration files. The second to run discovery, analyses, and reporting.
-
-```
-oneClick config [-p <project name>] 
-		or
-oneClick run -p <project name>
-```
-
 # Global Configuration
 
 Running oneClick requires access to the CAST Imaging Console tools, Highlight portal toolset, and Imaging Dashboard REST API. This information is stored in the OneClick global configuration file, *\<base folder location\>/.oneclick/config.json*. When a new project is created, the global configuration is included in the project configuration file. The following sections describes how to configure the global configuration file.
