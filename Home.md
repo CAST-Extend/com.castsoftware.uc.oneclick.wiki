@@ -13,6 +13,9 @@ This includes:
 1. Run CAST Highlight Analysis
 1. Generate Due Diligence Assessment Report
 
+Note:
+> Alterations to AIP Council Version 2 and the Integrated Dashboard have caused the Assessment Report Generator to no longer operate with the Intgrated Dashboard. To bypass this issue, you should switch to the Standalone Dashboard.
+
 # OneClick Installation
 ## Prerequisites
 
