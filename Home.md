@@ -16,17 +16,6 @@ This includes:
 Note:
 > Alterations to AIP Council Version 2 and the Integrated Dashboard have caused the Assessment Report Generator to no longer operate with the Intgrated Dashboard. To bypass this issue, you should switch to the Standalone Dashboard.
 
-# OneClick Installation
-## Prerequisites
-
-Running OneClick requires access to:
-* AIP Console – version 1.28 or higher
-* Highlight – version 5.4.70 or higher
-* AIP Dashboard REST API – version 2.9.1 or higher
-* Cast Storage System (CSS) – version 4 or higher
-* Python – version 3.10
-
-In addition, it requires the installation and location of CAST Imaging Console and Highlight automation tools. These tools are available either on the CAST Extend website or Highlight portal.
 
 # Global Configuration
 
