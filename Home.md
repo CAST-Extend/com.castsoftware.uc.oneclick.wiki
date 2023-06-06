@@ -32,7 +32,7 @@ This extension is compatible with **all AIP versions from 8.3.3** and above, and
 <a name="KnownIssues"></a>
 # Known issues
 
-- Alterations to AIP Council Version 2 and the Integrated Dashboard have caused the Assessment Report Generator to no longer operate with the Integrated Dashboard. To bypass this issue, you should switch to the Standalone Dashboard.
+- Alterations to AIP Council Version 2 have caused the Assessment Report Generator to no longer operate with the Integrated Dashboard. To bypass this issue, you should switch to the Standalone Dashboard.
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
