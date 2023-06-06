@@ -1,4 +1,3 @@
-# OneClick Installation Guide
 This guide will walk you through the installation process for the OneClick extension from the CAST Extend website. The steps below will help you set up the OneClick tool on your system.
 
 ## Prerequisites
