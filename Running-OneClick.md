@@ -1,3 +1,14 @@
+# Command Line Arguments
+<a name="configuration"></a>
+
+OneClick has two types of arguments, config and run. The first is used to configure the global and/or project configuration files. The second to run discovery, analyses, and reporting.
+
+```
+oneClick config [-p <project name>] 
+		or
+oneClick run -p <project name>
+```
+
 # Creating a New Project
 Starting a new project? Create a folder within the DELIVER folder and label it according to the project's description. In this folder, you should also make sub-folders to represent each application within the project. Afterward, add the relevant project source code to each of these sub-folders. Remember that applications can always be added to an existing project.
 
