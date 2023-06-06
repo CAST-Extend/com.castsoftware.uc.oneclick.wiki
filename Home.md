@@ -16,10 +16,6 @@ This includes:
 Note:
 > Alterations to AIP Council Version 2 and the Integrated Dashboard have caused the Assessment Report Generator to no longer operate with the Intgrated Dashboard. To bypass this issue, you should switch to the Standalone Dashboard.
 
-
-# Global Configuration
-
-
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
