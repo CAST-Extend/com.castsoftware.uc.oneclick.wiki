@@ -1,19 +1,33 @@
 # Release Notes
+## Version 0.2.4 Release Notes - October 4, 2023
+### Enhancements
+* Installation has been expanded to allow for any drive
+* CLOC excel sheet number formatting 
+* Show progress with each step
+* Health factors removed from Technical Overview table
+* All generated excel sheets column widths are set to match text size
+    * Minimum width of 15 characters
+    * Maximum width of 150 characters
+* Report template added to GitHub 
+  
+### Bug Fixes
+* Check for configuration files, if not there add questions to discovery report
+* ISO 5055 compliance report is generated in % compliance instead of grade
 
 ## Version 0.2.3 Release Notes - August 31, 2023
 ### Application discovery
-* Expanded unzip capabilties to include .tar, gztar, bztar, and tgz files
-* To optimize the running of CLOC in a Windows environment, utilize the subst function to create a temporary drive, which avoids the long path issue while runnin CLOC. 
-* In windows environment, use subst to create a temporty drive to shorten the file name length while running CLOC 
+* Expanded unzip capabilities to include .tar, gztar, bztar, and tgz files
+* To optimize the running of CLOC in a Windows environment, utilize the subst function to create a temporary drive, which avoids the long path issue while running CLOC. 
+* In windows environment, use subst to create a temporary drive to shorten the file name length while running CLOC 
 * Expand cleanup to support regular expression in the file and folder cleanup lists 
 * Enhanced discovery report
-    * adjusted lines of code output to render as KLoc, or MLoc
-    * Corrected Technolgy count missmatch
-    * Corrected SQL count missmatch 
+    * Adjusted lines of code output to render as KLoc, or MLoc
+    * Corrected Technolgy count mismatch
+    * Corrected SQL count mismatch 
   
 ### Analysis
 * Corrected HL-WORK folder not always being created issue
-* Create application if it not exists in Highlight
+* Create application if it does not exist in Highlight
 * Corrected - skip analysis if already marked as done
 
 ### Reporting
