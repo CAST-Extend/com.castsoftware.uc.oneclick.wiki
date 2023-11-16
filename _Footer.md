@@ -1,4 +1,15 @@
 # Release Notes
+
+## Version 1.0.2 Release Notes - November 16, 2023
+
+### Enhancements:
+* Added CoffeeScript to ListOfTechnologies.csv.
+* Introduced the CAST profiler.
+
+### Bug Fixes:
+* Resolved an issue in the EdgeV2 application where it was previously unable to detect SQL artifacts in single-application scenarios.
+* Enhanced sqlDiscovery by adding a filename column.
+
 ## Version 0.2.4 Release Notes - October 4, 2023
 ### Enhancements
 * Installation has been expanded to allow for any drive
