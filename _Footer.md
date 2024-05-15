@@ -1,4 +1,8 @@
 # Release Notes
+## Version 1.0.4 Release Notes - December 15, 2023
+### Enhancements:
+* OneClick logs are revised to provide discovery information as the process continues to discover and run application analysis.
+* Categorized logs into sections and standardized them to include tags for information, warning, and error messages.
 
 ## Version 1.0.3 Release Notes - December 15, 2023
 ### Enhancements:
