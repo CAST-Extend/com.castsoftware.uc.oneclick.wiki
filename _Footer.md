@@ -1,5 +1,17 @@
 # Release Notes
 
+## Version 1.0.3 Release Notes - December 15, 2023
+### Enhancements:
+* Don't prompt for missing analysis configuration items when ending the process before analysis 
+* Improved user experience during application setup 
+* Add warning message if no supported technologies remain after cleanup  
+
+### Bug Fixes
+* For new installations, validate existence of base folder, create if required. 
+* Configuration - Java Home not being set correctly
+* Highlight - Correct URL to allow it to work with both REST API and CLI
+ 
+
 ## Version 1.0.2 Release Notes - November 16, 2023
 
 ### Enhancements:
