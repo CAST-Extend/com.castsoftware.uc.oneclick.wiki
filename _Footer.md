@@ -1,4 +1,9 @@
 # Release Notes
+## Version 1.0.5-beta Release Notes - May 30, 2024
+* Improvements in installation
+* Updated Templates
+* Bug Fixes
+
 ## Version 1.0.4 Release Notes - May 15, 2024
 ### Enhancements:
 * OneClick logs are revised to provide discovery information as the process continues to discover and run application analysis.
