@@ -1,4 +1,10 @@
 # Release Notes
+## Version 1.0.11 Release Notes - June 28, 2024
+* Installation Improvements
+* Added execution vs working folders
+* Merged AIP and HL Staging folder into one for both
+* Bug Fixes
+
 ## Version 1.0.5-beta Release Notes - May 30, 2024
 * Improvements in installation
 * Updated Templates
