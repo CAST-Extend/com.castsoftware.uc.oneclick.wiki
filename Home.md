@@ -14,3 +14,5 @@ OneClick allows for an MRI and/or Highlight analysis with minimal human involvem
   * Perform the analysis.
   * Upload the findings.
 * Provide console and log status for user review.
+
+In the last year, it has become evident that OneClick excels at conducting Highlight analysis, especially when multiple applications are under review. It has been updated to facilitate installation, incorporating the newest Highlight tools. However, this update has not yet been applied to MRI; it will be included in the upcoming version.
