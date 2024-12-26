@@ -1,4 +1,10 @@
 # Release Notes
+## Version 1.1.2 Release Notes - December 2024
+* Run multiple CLOC processes simultaneously
+* Run multiple Highlight analysis processes simultaneously
+* Rework console display to be more user friendly
+* Add Highlight CLI as part of the OneClick Installation process 
+ 
 ## Version 1.0.11 Release Notes - June 28, 2024
 * Installation Improvements
 * Added execution vs working folders
