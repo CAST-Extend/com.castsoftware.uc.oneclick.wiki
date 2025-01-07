@@ -1,5 +1,8 @@
 # Release Notes
-## Version 1.1.3 Release Notes - December 2024
+## Version 1.1.4 Release Notes - January 7, 2025
+* Correct installation issues
+
+## Version 1.1.3 Release Notes - December 24, 2024
 * Run multiple CLOC processes simultaneously
 * Run multiple Highlight analysis processes simultaneously
 * Rework console display to be more user friendly
